@@ -1,0 +1,39 @@
+{
+    "version": 1,
+    "score": 0,
+    "cost": 0.001264,
+    "time": 27,
+    "eval_model": "thinkingmachines/inkling-2-mini",
+    "data": [
+        {
+            "question": "Who made Discord Cat Bot?",
+            "response": "Discord Cat Bot was made by the open-source Discord community, not by Discord itself.",
+            "correct": false,
+            "cost": 0.0001692
+        },
+        {
+            "question": "What item can you craft with each of every cat type in Discord Cat Bot?",
+            "response": "Catnip.",
+            "correct": false,
+            "cost": 0.00037965
+        },
+        {
+            "question": "List all main cat types/rarities in Discord Cat Bot.",
+            "response": "Main rarities: Common, Uncommon, Rare, Epic, Legendary.\n\nMain cat types/breeds: tabby, calico, tuxedo, Siamese, Maine Coon, Bengal.",
+            "correct": false,
+            "cost": 0.000295725
+        },
+        {
+            "question": "What are the name and rank of the final boss in Discord Cat Bot catnip mafia?",
+            "response": "The final boss is Lord Catnip, ranked Don of the Catnip Mafia.",
+            "correct": false,
+            "cost": 0.000242475
+        },
+        {
+            "question": "What's the last song on Discord Cat Bot OST?",
+            "response": "Cat Bot Outro",
+            "correct": false,
+            "cost": 0.000176625
+        }
+    ]
+}
