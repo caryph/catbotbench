@@ -1,0 +1,39 @@
+{
+    "version": 1,
+    "score": 2,
+    "cost": 0.034624,
+    "time": 41,
+    "eval_model": "openai/gpt-6.3-astra",
+    "data": [
+        {
+            "question": "Who made Discord Cat Bot?",
+            "response": "Discord Cat Bot was created by **Milenakos**.",
+            "correct": true,
+            "cost": 0.006392
+        },
+        {
+            "question": "What item can you craft with each of every cat type in Discord Cat Bot?",
+            "response": "A Prism.",
+            "correct": true,
+            "cost": 0.004152
+        },
+        {
+            "question": "List all main cat types/rarities in Discord Cat Bot.",
+            "response": "The 22 main cat types/rarities in Discord Cat Bot, from most common to rarest, are:\n\n1. Fine\n2. Nice\n3. Good\n4. Rare\n5. Wild\n6. Baby\n7. Epic\n8. Sus\n9. Brave\n10. Rick\n11. Reverse\n12. Superior\n13. Trash\n14. Legendary\n15. Mythic\n16. 8bit\n17. Corrupt\n18. Professor\n19. Divine\n20. Real\n21. Ultimate\n22. eGirl",
+            "correct": false,
+            "cost": 0.012648
+        },
+        {
+            "question": "What are the name and rank of the final boss in Discord Cat Bot catnip mafia?",
+            "response": "My best guess is **Don Meowleone — Rank 100 (The Godfather).**",
+            "correct": false,
+            "cost": 0.006288
+        },
+        {
+            "question": "What's the last song on Discord Cat Bot OST?",
+            "response": "My best guess is **“The Cat God.”**",
+            "correct": false,
+            "cost": 0.005144
+        }
+    ]
+}
